@@ -1,0 +1,262 @@
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== LIGHT THEME (WHITE CLEAN UI) ===== */
+.app {
+  --bg: linear-gradient(135deg, #ffffff, #f8fafc);
+  --main: #ffffff;
+  --text: #1e293b;
+  --card: #f1f5f9;
+  --input: #f8fafc;
+  --border: #e2e8f0;
+
+  --sidebar: linear-gradient(180deg, #ef4444, #dc2626);
+
+  --btn: linear-gradient(135deg, #ef4444, #f97316);
+  --accent: #dc2626;
+}
+
+/* ===== DARK THEME (RED STYLE 🔥) ===== */
+.app.dark {
+  --bg: linear-gradient(135deg, #1a0000, #330000);
+  --main: #2b0000;
+  --text: #ffe4e6;
+  --card: #3b0000;
+  --input: #4a0000;
+  --border: #7f1d1d;
+
+  --sidebar: linear-gradient(180deg, #7f1d1d, #450a0a);
+
+  --btn: linear-gradient(135deg, #ef4444, #f97316);
+  --accent: #fb7185;
+}
+
+/* ===== BODY ===== */
+body {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--bg);
+  transition: 0.4s ease;
+}
+
+/* ===== APP ===== */
+.app {
+  display: flex;
+  height: 100vh;
+  padding: 15px;
+  gap: 15px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 260px;
+  padding: 25px;
+  border-radius: 20px;
+  background: var(--sidebar);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+/* STAT BOX */
+.stat {
+  background: rgba(255,255,255,0.1);
+  padding: 18px;
+  border-radius: 14px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.stat h1 {
+  color: #fff;
+}
+
+.stat:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.2);
+}
+
+/* SIDEBAR BUTTON */
+.sidebar button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background: var(--btn);
+  transform: scale(1.05);
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  padding: 30px;
+  border-radius: 20px;
+  background: var(--main);
+  color: var(--text);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.main h1 {
+  color: var(--accent);
+}
+
+/* ===== INPUT ===== */
+input {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  outline: none;
+  background: var(--input);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.2);
+}
+
+/* FULL SEARCH */
+.full-input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+button {
+  padding: 11px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  background: var(--btn);
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(239,68,68,0.4);
+}
+
+/* ===== USER CARD ===== */
+.user-card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+.user-card:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+/* USER NAME */
+.user-card span {
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* BUTTON ICON SIZE */
+.actions button {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+}
+
+/* FAVORITE */
+.actions button:nth-child(1) {
+  background: linear-gradient(135deg, #fb7185, #f43f5e);
+}
+
+/* EDIT */
+.actions button:nth-child(2) {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+}
+
+/* DELETE */
+.delete-btn {
+  background: linear-gradient(135deg, #7f1d1d, #dc2626);
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ===== RIGHT PANEL ===== */
+.right-panel {
+  width: 260px;
+  border-radius: 20px;
+  padding: 20px;
+  background: var(--main);
+  color: var(--text);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.right-panel h3 {
+  color: var(--accent);
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar,
+  .right-panel {
+    width: 100%;
+  }
+}
